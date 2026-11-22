@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tablescope"
+version = "0.1.0"
+description = "Open data files in your browser to browse, filter, profile, query, and chart them, or ask questions in plain language."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+excel = ["openpyxl>=3"]
+
+[project.scripts]
+tablescope = "tablescope.__main__:main"
+
+[tool.setuptools]
+packages = ["tablescope"]
+
+[tool.setuptools.package-data]
+tablescope = ["static/*.html"]
