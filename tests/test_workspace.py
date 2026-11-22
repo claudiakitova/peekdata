@@ -8,8 +8,8 @@ from pathlib import Path
 from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from tablescope import ask  # noqa: E402
-from tablescope.workspace import Workspace, WorkspaceError  # noqa: E402
+from peekdata import ask  # noqa: E402
+from peekdata.workspace import Workspace, WorkspaceError  # noqa: E402
 
 
 class Files(unittest.TestCase):

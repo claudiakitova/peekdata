@@ -109,7 +109,7 @@ def make_handler(workspace):
 def serve(workspace, port=8765, open_browser=True):
     server = ThreadingHTTPServer(("127.0.0.1", port), make_handler(workspace))
     url = f"http://127.0.0.1:{server.server_address[1]}/"
-    print(f"tablescope is running at {url}  (Ctrl+C to stop)")
+    print(f"peekdata is running at {url}  (Ctrl+C to stop)")
     if open_browser:
         threading.Timer(0.5, webbrowser.open, (url,)).start()
     try:

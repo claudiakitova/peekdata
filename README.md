@@ -1,10 +1,10 @@
-# tablescope
+# peekdata
 
 Open data files in your browser to browse, filter, profile, query, and chart them, or ask questions about them in plain language.
 
 ```
 pip install .
-tablescope sales.csv customers.xlsx shop.db
+peekdata sales.csv customers.xlsx shop.db
 ```
 
 The page opens at http://127.0.0.1:8765. Everything runs on your computer, and your files are only read, never changed.
@@ -49,7 +49,7 @@ The page uses a JSON API that scripts can call too:
 ## Options
 
 ```
-tablescope FILE [FILE ...] [--port 8765] [--no-browser]
+peekdata FILE [FILE ...] [--port 8765] [--no-browser]
 ```
 
 `--port 0` picks a free port.

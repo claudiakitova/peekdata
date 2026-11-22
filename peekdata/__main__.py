@@ -1,4 +1,4 @@
-"""Run: python -m tablescope FILE [FILE ...]"""
+"""Run: python -m peekdata FILE [FILE ...]"""
 import argparse
 import sys
 
@@ -7,7 +7,7 @@ from .workspace import Workspace, WorkspaceError
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(prog="tablescope", description="Explore data files in your browser.")
+    parser = argparse.ArgumentParser(prog="peekdata", description="Explore data files in your browser.")
     parser.add_argument("files", nargs="+", help="SQLite databases, CSV, TSV, JSON or Excel files")
     parser.add_argument("--port", type=int, default=8765, help="port for the local page (default 8765; 0 picks a free one)")
     parser.add_argument("--no-browser", action="store_true", help="don't open the browser")

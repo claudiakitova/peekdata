@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "tablescope"
+name = "peekdata"
 version = "0.1.0"
 description = "Open data files in your browser to browse, filter, profile, query, and chart them, or ask questions in plain language."
 readme = "README.md"
@@ -15,10 +15,10 @@ dependencies = []
 excel = ["openpyxl>=3"]
 
 [project.scripts]
-tablescope = "tablescope.__main__:main"
+peekdata = "peekdata.__main__:main"
 
 [tool.setuptools]
-packages = ["tablescope"]
+packages = ["peekdata"]
 
 [tool.setuptools.package-data]
-tablescope = ["static/*.html"]
+peekdata = ["static/*.html"]
