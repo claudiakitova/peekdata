@@ -39,7 +39,7 @@ def to_sql(workspace, question, service, key, model=None):
     if service not in SERVICES:
         raise AskError(f"unknown AI service {service}")
     if not key:
-        raise AskError(f"enter a {service} API key (free at {SERVICES[service]['key_url']})")
+        raise AskError(f"enter a {service} API key (get one at {SERVICES[service]['key_url']})")
     context = []
     for t in workspace.tables():
         context.append(f"Table {workspace._ref(t['name'])}, {t['rows']} rows:\n  columns: "

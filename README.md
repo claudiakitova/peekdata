@@ -31,7 +31,7 @@ Each file becomes one or more tables in the same workspace, so a query can join 
 
 ## Asking questions
 
-Asking needs a free API key from [Gemini](https://aistudio.google.com/apikey), [Mistral](https://console.mistral.ai/api-keys), or [Groq](https://console.groq.com/keys), entered on the page. To write the query, the service gets the tables' names, their columns, and three example rows from each table. It never gets the rest of the data, and the query itself runs on your computer.
+Asking needs an API key from [Gemini](https://aistudio.google.com/apikey), [Mistral](https://console.mistral.ai/api-keys), or [Groq](https://console.groq.com/keys), entered on the page. Gemini and Groq give free keys. Mistral's API needs prepaid credits from January 1, 2027. To write the query, the service gets the tables' names, their columns, and three example rows from each table. It never gets the rest of the data, and the query itself runs on your computer.
 
 ## For other programs
 
