@@ -15,6 +15,9 @@ SERVICES = {
                 "model": "mistral-medium-latest", "key_url": "https://console.mistral.ai/api-keys"},
     "Groq": {"url": "https://api.groq.com/openai/v1/chat/completions",
              "model": "openai/gpt-oss-120b", "key_url": "https://console.groq.com/keys"},
+    # Amazon's Ergo, an open-weights model, through the Hugging Face router; paid from the account's credits
+    "Hugging Face": {"url": "https://router.huggingface.co/v1/chat/completions",
+                     "model": "Amazon-FMR/Ergo", "key_url": "https://huggingface.co/settings/tokens"},
 }
 
 INSTRUCTIONS = (
@@ -57,6 +60,8 @@ def to_sql(workspace, question, service, key, model=None):
         text = error.read().decode(errors="replace")
         if error.code in (401, 403) or "api key" in text.lower():
             raise AskError(f"that {service} API key didn't work")
+        if error.code == 402:
+            raise AskError(f"your {service} account is out of credits")
         if error.code == 429:
             raise AskError(f"{service}'s free limit was reached; wait a minute and try again")
         if error.code >= 500:
